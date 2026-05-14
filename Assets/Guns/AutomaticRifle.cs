@@ -10,7 +10,7 @@ public class AutomaticRifle : Gun
             return false;
 
         var b = Instantiate(bulletPrefab, gunBarrelEnd.transform.position, gunBarrelEnd.rotation);
-        b.GetComponent<Projectile>().Initialize(3, 100, 2, 5, null); // version without special effect
+        b.GetComponent<Projectile>().Initialize(2, 100, 2, 2, null); // version without special effect
         
         anim.SetTrigger("shoot");
         elapsed = 0;
