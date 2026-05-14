@@ -28,7 +28,9 @@ public class Gun : MonoBehaviour
     }
 
     // Update is called once per frame
-    void Update()
+
+    //Needed to override the update function for the minigun
+    protected virtual void Update()
     {
         elapsed += Time.deltaTime;
 
